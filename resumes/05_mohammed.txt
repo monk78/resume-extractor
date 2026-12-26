@@ -1,0 +1,3 @@
+Mohammed Khan - Android developer.
+Building apps professionally since 2017. Kotlin, Java, Jetpack Compose, Firebase.
+Write to mkhan.dev@example.net. Call +91 00000 00005.

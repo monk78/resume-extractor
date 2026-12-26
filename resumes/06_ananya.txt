@@ -1,0 +1,3 @@
+Hello! My name is Ananya Gupta and I'm a fresh graduate (B.Tech, 2025).
+Internship at a fintech startup in 2025 where I used Python, Pandas and scikit-learn.
+You can reach me on ananya.g@example.com or 0000000006.

@@ -1,0 +1,3 @@
+Hi, I am Rahul Verma. I have been working as a backend developer since 2019,
+mostly with Python, Django and PostgreSQL, and lately some AWS.
+Reach me at rahul.v@example.com or +91 00000 00001.

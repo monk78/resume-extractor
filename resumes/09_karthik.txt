@@ -1,0 +1,5 @@
+Resume of Karthik Reddy
+Cloud engineer at TCS from June 2015 to March 2019, then cloud architect at Accenture till date.
+Certifications: AWS Solutions Architect, Azure Administrator.
+Skills - AWS, Azure, Python, Ansible, networking
+Email: k.reddy@example.com  Phone: (+91) 00000 00009

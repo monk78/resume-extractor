@@ -1,0 +1,4 @@
+Name - Sneha Iyer
+Contact - sneha.iyer@example.com / 000-0000-0004
+I started my career as a QA tester in 2018 and moved into DevOps two years later.
+Daily tools: Docker, Kubernetes, Jenkins, Terraform, Linux.

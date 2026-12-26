@@ -1,0 +1,4 @@
+ARJUN MEHTA
+Senior Frontend Engineer | arjun.mehta@example.org | Mobile: +91-00000-00003
+Experience: Infosys (2016-2020), Swiggy (2020-present)
+Tech: React, TypeScript, Next.js, GraphQL, Jest

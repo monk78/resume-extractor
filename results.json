@@ -1,0 +1,148 @@
+[
+  {
+    "file": "01_rahul.txt",
+    "name": "Rahul Verma",
+    "email": "rahul.v@example.com",
+    "phone": "+91 00000 00001",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "AWS"
+    ],
+    "career_start_year": 2019,
+    "years_of_experience": 7
+  },
+  {
+    "file": "02_priya.txt",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone": "00000 00002",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Tableau",
+      "Python"
+    ],
+    "career_start_year": 2021,
+    "years_of_experience": 5
+  },
+  {
+    "file": "03_arjun.txt",
+    "name": "ARJUN MEHTA",
+    "email": "arjun.mehta@example.org",
+    "phone": "+91-00000-00003",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "GraphQL",
+      "Jest"
+    ],
+    "career_start_year": 2016,
+    "years_of_experience": 10
+  },
+  {
+    "file": "04_sneha.txt",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "phone": "000-0000-0004",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Terraform",
+      "Linux"
+    ],
+    "career_start_year": 2018,
+    "years_of_experience": 8
+  },
+  {
+    "file": "05_mohammed.txt",
+    "name": "Mohammed Khan",
+    "email": "mkhan.dev@example.net",
+    "phone": "+91 00000 00005",
+    "skills": [
+      "Kotlin",
+      "Java",
+      "Jetpack Compose",
+      "Firebase"
+    ],
+    "career_start_year": 2017,
+    "years_of_experience": 9
+  },
+  {
+    "file": "06_ananya.txt",
+    "name": "Ananya Gupta",
+    "email": "ananya.g@example.com",
+    "phone": "0000000006",
+    "skills": [
+      "Python",
+      "Pandas",
+      "scikit-learn"
+    ],
+    "career_start_year": 2025,
+    "years_of_experience": 1
+  },
+  {
+    "file": "07_vikram.txt",
+    "name": "Vikram Singh",
+    "email": "vikram.singh@example.com",
+    "phone": "+91 00000 00007",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "microservices",
+      "team leadership",
+      "system design"
+    ],
+    "career_start_year": 2014,
+    "years_of_experience": 12
+  },
+  {
+    "file": "08_fatima.txt",
+    "name": "Fatima Sheikh",
+    "email": "fatima.design@example.com",
+    "phone": "00000 00008",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "User Research",
+      "Prototyping",
+      "HTML/CSS"
+    ],
+    "career_start_year": 2020,
+    "years_of_experience": 6
+  },
+  {
+    "file": "09_karthik.txt",
+    "name": "Karthik Reddy",
+    "email": "k.reddy@example.com",
+    "phone": "+91 00000 00009",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Python",
+      "Ansible",
+      "networking"
+    ],
+    "career_start_year": 2015,
+    "years_of_experience": 11
+  },
+  {
+    "file": "10_neha.txt",
+    "name": "Neha Joshi",
+    "email": "neha.joshi@example.com",
+    "phone": "00000 00010",
+    "skills": [
+      "PyTorch",
+      "Python",
+      "MLflow",
+      "SQL",
+      "R",
+      "statistics"
+    ],
+    "career_start_year": 2020,
+    "years_of_experience": 6
+  }
+]

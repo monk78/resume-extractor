@@ -1,0 +1,4 @@
+Neha Joshi | Machine learning engineer
+neha.joshi@example.com, 00000 00010
+2022 - now: ML engineer at a healthtech company (PyTorch, Python, MLflow, SQL)
+2020 - 2022: Data scientist at a retail chain (R, Python, statistics)
